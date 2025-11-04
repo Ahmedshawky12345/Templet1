@@ -1,0 +1,124 @@
+
+/* genral */
+:root{
+    --main-color:#10cab7
+}
+
+
+   /* header */
+.header .container{
+  width: 90%; /* بدل 700px */
+  max-width: 700px;
+  margin: auto;
+  font-size: 30px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;   
+}
+
+
+/* landing */
+.landing{
+    height: calc(100vh - 70px);
+  position: relative;
+  background: linear-gradient(135deg, #0e1726, #1a2a40); /* خلفية مؤقتة */
+  color: white;
+  text-align: center;
+    
+
+}
+.landing .introtext{
+    margin: 0px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+
+}
+.landing h1{
+    font-size: 40px;
+    text-align: center;
+    font-weight: 600;
+
+}
+.landing p{
+    font-size: 30px;
+    align-items: center;
+    font-size: 40px;
+    line-height: 60px;
+
+}
+
+@media (max-width: 992px) {
+  .landing h1 {
+    font-size: 32px;
+  }
+  .landing p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header .container {
+    font-size: 25px;
+  }
+  .landing h1 {
+    font-size: 26px;
+  }
+  .landing p {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 480px) {
+  .header .container {
+    font-size: 20px;
+  }
+  .landing h1 {
+    font-size: 22px;
+  }
+  .landing p {
+    font-size: 14px;
+  }
+}
+
+/* ------------- feater ------------------------- */
+
+.feature    {
+  padding: 60px;
+    background-color: #f6f6f6;
+    display: flex;
+justify-content: center;
+align-items: center;
+}
+.feature .container{
+display: grid;
+grid-template-columns: repeat(auto-fill,minmax(300px,1fr));
+grid-gap:20px;
+margin: auto;
+width: 90%;
+text-align: center;
+
+
+}
+.feature .container .feat i{
+    font-size: 30px;
+
+
+}
+.feature .container .feat h1{
+    font-size: 40px;
+    font-weight: 800;
+
+
+}
+.feature .container .feat p{
+    font-size: 23px;
+    line-height: 35px;
+
+
+}
+
+
